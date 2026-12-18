@@ -1,4 +1,4 @@
-# ![JobNextU — Android job board](docs/neon/cover.svg?v=cinema1)
+# ![JobNextU — Android job board](docs/neon/cover.svg?v=action1)
 
 Students can post a job, apply for it from another account and follow the decision on the same Android device. The entire demo runs against one local SQLite database.
 
